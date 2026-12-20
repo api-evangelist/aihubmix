@@ -68,6 +68,9 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/aihubmix-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -81,27 +84,30 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/aihubmix-anthropic-create-message-params-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/aihubmix-create-chat-completion-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/aihubmix-create-completion-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/aihubmix-create-image-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/aihubmix-create-moderation-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/aihubmix-create-transcription-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-10-17T182844.yml:
@@ -126,6 +132,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   llms/aihubmix-llms-provenance.yml:
@@ -165,6 +174,18 @@ artifacts:
   openapi/aihubmix-openai-compatible-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/aihubmix-aihubmix-unified-api-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/aihubmix-anthropic-compatible-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/aihubmix-google-vertex-ai-compatible-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/aihubmix-openai-compatible-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/aihubmix-packages.yml:
     method: searched
     evidence: declared in the artifact
